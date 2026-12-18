@@ -1,0 +1,18 @@
+[package]
+name = "ara1695"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1695 Brazilian Science Notebook - local-first, trilingual, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1695"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1695"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
