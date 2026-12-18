@@ -1,0 +1,44 @@
+[
+  {
+    "name": "INPE",
+    "region": "Southeast",
+    "field": "Space & Earth observation",
+    "discoveries": 42,
+    "collaborations": 18
+  },
+  {
+    "name": "Fiocruz",
+    "region": "Southeast",
+    "field": "Public health",
+    "discoveries": 55,
+    "collaborations": 24
+  },
+  {
+    "name": "Embrapa",
+    "region": "Central-West",
+    "field": "Agriculture",
+    "discoveries": 48,
+    "collaborations": 20
+  },
+  {
+    "name": "CNPEM / LNLS",
+    "region": "Southeast",
+    "field": "Synchrotron light",
+    "discoveries": 31,
+    "collaborations": 16
+  },
+  {
+    "name": "Instituto Butantan",
+    "region": "Southeast",
+    "field": "Biomedicine",
+    "discoveries": 38,
+    "collaborations": 14
+  },
+  {
+    "name": "INPA",
+    "region": "North",
+    "field": "Amazon research",
+    "discoveries": 27,
+    "collaborations": 11
+  }
+]
